@@ -1,0 +1,1 @@
+{"name":"bot-wa-beast-store","version":"1.0.0","description":"Bot WhatsApp jualan BEAST STORE untuk grup WA","main":"bot.js","engines":{"node":">=20"},"scripts":{"start":"node bot.js","test":"node --check bot.js && node test.js"},"dependencies":{"@supabase/supabase-js":"^2.120.0","@whiskeysockets/baileys":"^7.2.1","pino":"^9.0.0"}}
